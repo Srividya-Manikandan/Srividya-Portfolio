@@ -4,22 +4,22 @@ import { FileText, CheckCircle2, Clock, ExternalLink } from "lucide-react"
 
 const publications = [
   {
-    title: "VerkChain: Fortifying Cloud Data Security with Verkle Tree-Based Blockchain Technology",
-    status: "Accepted",
-    url: "#",
-  },
-  {
-    title: "Advancing Sustainable Seaweed Production",
-    status: "Accepted",
-    url: "#",
-  },
-  {
     title: "Burdened by the Flow: A Gendered Perspective on Water and Sanitation",
     status: "Published",
     url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5775442",
   },
   {
-    title: "Azolla Cultivation for Sustainable Cattle Feed",
+    title: "VerkChain: Fortifying Cloud Data Security with Verkle Tree-Based Blockchain Technology",
+    status: "Accepted",
+    url: "#",
+  },
+  {
+    title: "Advancing Sustainable Seaweed Production: Linking Technology, Policy, and Ecology for a Resilient Blue Economy",
+    status: "Accepted",
+    url: "#",
+  },
+  {
+    title: "Azolla Cultivation: Improving Cattle Health Through Sustainable and Affordable Feed Solutions",
     status: "Submitted",
     url: "#",
   },

@@ -5,7 +5,7 @@ const achievements = [
   {
     icon: Trophy,
     title: "Top 100 students across Amrita campuses",
-    event: "SEFA 2025 (Microsoft India)",
+    event: "Nominated to attend SEFA 2025 (Microsoft India)",
   },
   {
     icon: Award,

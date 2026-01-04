@@ -6,7 +6,7 @@ const skillCategories = [
   {
     icon: Code2,
     title: "Programming Languages",
-    skills: ["C", "C++", "Python", "Java", "Haskell", "JavaScript", "SQL", "Solidity", "Dart"],
+    skills: ["C", "C++", "Python", "Java", "Haskell", "JavaScript", "SQL"],
   },
   {
     icon: Globe,
@@ -16,7 +16,7 @@ const skillCategories = [
   {
     icon: Smartphone,
     title: "Mobile App Development",
-    skills: ["Flutter"],
+    skills: ["Flutter","Dart"],
   },
   {
     icon: Database,
@@ -39,7 +39,7 @@ const skillCategories = [
     skills: [
       "OpenCV",
       "TensorFlow",
-      "PMediaPipe",
+      "MediaPipe",
       "KNN",
       "SVM",
       "Decision Tree",
